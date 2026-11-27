@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "SIMS | School Information & Management System",
+  "short_name": "SIMS",
+  "description": "School Information & Management System",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#f4f4f4",
+  "theme_color": "#00264d",
+  "icons": [
+    {
+      "src": "icons/sims-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/sims-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
